@@ -13,8 +13,7 @@
     if ($row && $user_id == $row['user_id'] && $user_pw == $row['user_pw']) {
         $_SESSION['user'] = $row;
         $_SESSION['user']['user_pw'] = '';
-        header('Location: main.php');
-    } else {
-        header('Location: index.php');
     }
+
+    header('Location: index.php');
 ?>

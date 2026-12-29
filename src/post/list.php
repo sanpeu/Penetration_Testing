@@ -1,7 +1,7 @@
 <?php
     require_once "../common.php";
     $conn = get_conn_blog();
-    $sql = "SELECT * FROM posts";
+    $sql = "SELECT * FROM posts ORDER BY id DESC;";
     
     $result = mysqli_query($conn, $sql);
 ?>
