@@ -2,7 +2,7 @@
     require_once "../common.php";
 
     $post_id = $_GET['no']; // 이거 숫자인지 검사
-    $conn = get_conn_blog();
+    $conn = get_conn();
     $sql = "SELECT * FROM posts WHERE id={$post_id};";
     $result = mysqli_query($conn, $sql);
     $row = mysqli_fetch_array($result);
