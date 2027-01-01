@@ -1,7 +1,9 @@
 <?php
     require_once "../common.php";
     $conn = get_conn();
-    $sql = "SELECT * FROM posts ORDER BY id DESC;";
+
+    $search = $_POST['search'] ?? "";
+    $sql = "SELECT * FROM posts WHERE content LIKE '%{$search}%'ORDER BY id DESC;";
     
     $result = mysqli_query($conn, $sql);
 ?>
@@ -14,4 +16,9 @@
             <?php echo "<a href='view.php?no={$row['id']}'>{$row['title']}</a>"?>
         </div>
     <?php } ?>
+    
+    <form action="list.php" method="POST">
+        <input type="text" name="search" placeholder="검색어입력">
+        <input type="submit" value="검색">
+    </form>
 </html>
