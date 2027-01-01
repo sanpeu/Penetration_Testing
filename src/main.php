@@ -1,5 +1,6 @@
 <?php
     require_once 'common.php';
+    include_once 'login_check.php';
 ?>
 
 <html>

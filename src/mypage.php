@@ -1,6 +1,7 @@
 <?php
     require_once 'common.php';
-
+    include_once 'login_check.php';
+    
     $user = $_SESSION['user'];
 ?>
 
