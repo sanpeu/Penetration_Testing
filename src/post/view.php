@@ -9,7 +9,7 @@
 ?>
 
 <html>
-    <?php echo $row['title']?>
+    <?php echo $row['title']?> | <?php echo $row['user_id']?> | <?php echo $row['created_at']?>
     <br>
     <?php echo $row['content']?>
     <a href="list.php">글목록</a>
