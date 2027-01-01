@@ -1,3 +1,7 @@
+<?php
+    include_once '../login_check.php';
+?>
+
 <!DOCTYPE html>
 <html>
     <body>

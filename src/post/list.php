@@ -8,7 +8,7 @@
 
 <html>
     <a href="../main.php">메인페이지</a>
-    <a href="post.html">글쓰기</a>
+    <a href="post.php">글쓰기</a>
     <?php while($row = mysqli_fetch_array($result)) {?>
         <div>
             <?php echo "<a href='view.php?no={$row['id']}'>{$row['title']}</a>"?>

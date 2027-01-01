@@ -9,8 +9,11 @@
 ?>
 
 <html>
+    <a href="list.php">글목록</a>
+    <br>
     <?php echo $row['title']?> | <?php echo $row['user_id']?> | <?php echo $row['created_at']?>
     <br>
     <?php echo $row['content']?>
-    <a href="list.php">글목록</a>
+    <br>
+    <?php echo "<a href='post_delete.php?no={$post_id}'>글삭제</a>" ?>
 </html>
