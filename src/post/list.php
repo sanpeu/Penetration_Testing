@@ -17,7 +17,7 @@
         </div>
     <?php } ?>
     
-    <form action="list.php" method="POST">
+    <form action="main.php" method="POST">
         <input type="text" name="search" placeholder="검색어입력">
         <input type="submit" value="검색">
     </form>
