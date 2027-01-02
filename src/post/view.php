@@ -15,5 +15,5 @@
     <br>
     <?php echo $row['content']?>
     <br>
-    <?php echo "<a href='post_delete.php?no={$post_id}'>글삭제</a>" ?>
+    <?php echo "<a href='post_update.php?no={$post_id}'>글수정</a>" ?> <?php echo "<a href='post_delete.php?no={$post_id}'>글삭제</a>" ?>
 </html>

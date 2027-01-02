@@ -10,4 +10,5 @@
     mysqli_query($conn, $sql);
 
     header("Location: list.php");
+    exit;
 ?>

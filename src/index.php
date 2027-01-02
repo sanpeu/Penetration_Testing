@@ -7,6 +7,7 @@
 
     if ($_SESSION['user']) {
         header('Location: main.php');
+        exit;
     }
 ?>
 

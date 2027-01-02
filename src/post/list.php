@@ -3,7 +3,7 @@
     $conn = get_conn();
 
     $search = $_POST['search'] ?? "";
-    $sql = "SELECT * FROM posts WHERE content LIKE '%{$search}%'ORDER BY id DESC;";
+    $sql = "SELECT * FROM posts WHERE title LIKE '%{$search}%'ORDER BY id DESC;";
     
     $result = mysqli_query($conn, $sql);
 ?>
