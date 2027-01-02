@@ -1,6 +1,7 @@
 <?php
     require_once '../common.php';
     include_once '../login_check.php';
+    include_once "to_main.php";
 
     $post_id = $_GET['no'];
     $user = $_SESSION['user'];
@@ -12,7 +13,7 @@
     $post = mysqli_fetch_array($result);
     
     if ($post['user_id'] != $user['user_id']) {
-        header("Location: list.php");
+        to_main();
         exit;
     }
 
@@ -21,7 +22,7 @@
         $content = $_POST['post_content'];
         $sql = "UPDATE posts SET title = '{$title}', content = '{$content}' WHERE id = {$post['id']};";
         mysqli_query($conn, $sql);
-        echo "<script>location.href='list.php'</script>";
+        to_main();
         exit;
     }
 ?>

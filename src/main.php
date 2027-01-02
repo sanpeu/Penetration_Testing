@@ -9,5 +9,7 @@
     <br>
     <a href="logout.php">logout</a>
     <br>
-    <a href="post/list.php">글목록</a>
+    <!-- <a href="post/list.php">글목록</a> -->
+    <hr>
+    <?php require_once 'post/list.php'; ?>
 </html>

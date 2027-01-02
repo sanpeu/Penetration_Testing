@@ -1,6 +1,7 @@
 <?php
     require_once '../common.php';
     include_once '../login_check.php';
+    include_once 'to_main.php';
 
     $post_id = $_GET['no'];
     $user = $_SESSION['user'];
@@ -16,6 +17,7 @@
         mysqli_query($conn, $sql);
     }
     
-    header("Location: list.php");
+    // header("Location: {$_SERVER['DOCUMENT_ROOT']}/main.php");
+    to_main();
     exit;
 ?>
